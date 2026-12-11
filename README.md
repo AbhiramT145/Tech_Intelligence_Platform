@@ -224,7 +224,6 @@ GITHUB_PER_PAGE=100
 GITHUB_MAX_PAGES=2
 ```
 
-The `.env` file is ignored by Git. Never commit your token or database password.
 
 ### 3. Build and start the platform
 
@@ -255,13 +254,6 @@ Expected containers: `ai_platform_api`, `ai_platform_postgres`, `airflow_webserv
 3. Click **Trigger DAG** and wait for the run to turn green.
 4. Open http://localhost:8000/docs to query the loaded data.
 
-If the Airflow user does not exist, create it:
-
-```bash
-docker exec -it airflow_webserver airflow users create \
-  --username admin --firstname Abhiram --lastname Bharadwaj \
-  --role Admin --email admin@example.com --password admin
-```
 
 ### 6. Verify the data in PostgreSQL
 
