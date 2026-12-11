@@ -770,3 +770,66 @@ NameError: name 'extract_github_data' is not defined
 [2026-12-11T06:05:42.323+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:42.323+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-11T06:05:42.346+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:42.346+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
 [2026-12-11T06:05:42.366+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.137 seconds
+[2026-12-11T06:06:12.603+0000] {processor.py:186} INFO - Started process (PID=715) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:06:12.605+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:06:12.611+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:06:12.611+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:06:12.658+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:06:12.686+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:06:12.686+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:06:12.711+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:06:12.711+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:06:12.731+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.135 seconds
+[2026-12-11T06:06:43.093+0000] {processor.py:186} INFO - Started process (PID=725) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:06:43.094+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:06:43.097+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:06:43.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:06:43.145+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:06:43.169+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:06:43.169+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:06:43.190+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:06:43.190+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:06:43.210+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.122 seconds
+[2026-12-11T06:07:13.602+0000] {processor.py:186} INFO - Started process (PID=735) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:07:13.604+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:07:13.608+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:07:13.608+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:07:13.662+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:07:13.685+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:07:13.685+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:07:13.708+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:07:13.707+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:07:13.728+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.131 seconds
+[2026-12-11T06:07:43.985+0000] {processor.py:186} INFO - Started process (PID=745) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:07:43.987+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:07:43.992+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:07:43.992+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:07:44.046+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:07:44.076+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:07:44.075+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:07:44.100+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:07:44.100+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:07:44.121+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.141 seconds
+[2026-12-11T06:08:14.447+0000] {processor.py:186} INFO - Started process (PID=755) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:08:14.449+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:08:14.454+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:08:14.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:08:14.505+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:08:14.528+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:08:14.528+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:08:14.552+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:08:14.552+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:08:14.575+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.133 seconds
+[2026-12-11T06:08:44.925+0000] {processor.py:186} INFO - Started process (PID=765) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:08:44.929+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:08:44.934+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:08:44.934+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:08:44.993+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:08:45.018+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:08:45.017+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:08:45.041+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:08:45.041+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:08:45.166+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.249 seconds
+[2026-12-11T06:09:15.888+0000] {processor.py:186} INFO - Started process (PID=775) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:09:15.890+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:09:15.893+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:09:15.893+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:09:15.938+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:09:15.962+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:09:15.961+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:09:15.987+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:09:15.987+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:09:16.006+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.124 seconds
+[2026-12-11T06:09:46.347+0000] {processor.py:186} INFO - Started process (PID=785) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:09:46.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:09:46.354+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:09:46.353+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:09:46.420+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:09:46.443+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:09:46.443+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:09:46.466+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:09:46.466+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:09:46.489+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.146 seconds
+[2026-12-11T06:10:16.710+0000] {processor.py:186} INFO - Started process (PID=795) to work on /opt/airflow/dags/github_etl.py
+[2026-12-11T06:10:16.712+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/github_etl.py for tasks to queue
+[2026-12-11T06:10:16.716+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:10:16.716+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:10:16.770+0000] {processor.py:925} INFO - DAG(s) 'github_etl_pipeline' retrieved from /opt/airflow/dags/github_etl.py
+[2026-12-11T06:10:16.800+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:10:16.800+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:10:16.830+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:10:16.829+0000] {dag.py:4180} INFO - Setting next_dagrun for github_etl_pipeline to 2026-12-11 06:00:00+00:00, run_after=2026-12-11 07:00:00+00:00
+[2026-12-11T06:10:16.853+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/github_etl.py took 0.150 seconds
