@@ -860,3 +860,31 @@
 [2026-12-11T06:03:40.149+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:03:40.149+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-11T06:03:40.202+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:03:40.202+0000] {dag.py:4180} INFO - Setting next_dagrun for fastapi_health_check to 2026-12-11 00:00:00+00:00, run_after=2026-12-12 00:00:00+00:00
 [2026-12-11T06:03:40.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fastapi_health_check.py took 0.355 seconds
+[2026-12-11T06:04:10.518+0000] {processor.py:186} INFO - Started process (PID=678) to work on /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:04:10.520+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fastapi_health_check.py for tasks to queue
+[2026-12-11T06:04:10.525+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:04:10.525+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:04:10.567+0000] {processor.py:925} INFO - DAG(s) 'fastapi_health_check' retrieved from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:04:10.595+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:04:10.595+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:04:10.621+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:04:10.621+0000] {dag.py:4180} INFO - Setting next_dagrun for fastapi_health_check to 2026-12-11 00:00:00+00:00, run_after=2026-12-12 00:00:00+00:00
+[2026-12-11T06:04:10.645+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fastapi_health_check.py took 0.132 seconds
+[2026-12-11T06:04:41.099+0000] {processor.py:186} INFO - Started process (PID=688) to work on /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:04:41.101+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fastapi_health_check.py for tasks to queue
+[2026-12-11T06:04:41.104+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:04:41.104+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:04:41.138+0000] {processor.py:925} INFO - DAG(s) 'fastapi_health_check' retrieved from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:04:41.164+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:04:41.164+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:04:41.194+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:04:41.194+0000] {dag.py:4180} INFO - Setting next_dagrun for fastapi_health_check to 2026-12-11 00:00:00+00:00, run_after=2026-12-12 00:00:00+00:00
+[2026-12-11T06:04:41.222+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fastapi_health_check.py took 0.127 seconds
+[2026-12-11T06:05:11.580+0000] {processor.py:186} INFO - Started process (PID=698) to work on /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:05:11.586+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fastapi_health_check.py for tasks to queue
+[2026-12-11T06:05:11.592+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:11.591+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:05:11.640+0000] {processor.py:925} INFO - DAG(s) 'fastapi_health_check' retrieved from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:05:11.668+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:11.667+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:05:11.690+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:11.689+0000] {dag.py:4180} INFO - Setting next_dagrun for fastapi_health_check to 2026-12-11 00:00:00+00:00, run_after=2026-12-12 00:00:00+00:00
+[2026-12-11T06:05:11.711+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fastapi_health_check.py took 0.135 seconds
+[2026-12-11T06:05:42.242+0000] {processor.py:186} INFO - Started process (PID=708) to work on /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:05:42.244+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fastapi_health_check.py for tasks to queue
+[2026-12-11T06:05:42.247+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:42.247+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:05:42.289+0000] {processor.py:925} INFO - DAG(s) 'fastapi_health_check' retrieved from /opt/airflow/dags/fastapi_health_check.py
+[2026-12-11T06:05:42.314+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:42.314+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-11T06:05:42.335+0000] {logging_mixin.py:190} INFO - [2026-12-11T06:05:42.335+0000] {dag.py:4180} INFO - Setting next_dagrun for fastapi_health_check to 2026-12-11 00:00:00+00:00, run_after=2026-12-12 00:00:00+00:00
+[2026-12-11T06:05:42.358+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fastapi_health_check.py took 0.121 seconds

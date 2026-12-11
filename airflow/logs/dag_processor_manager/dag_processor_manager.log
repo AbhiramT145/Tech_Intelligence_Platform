@@ -1113,3 +1113,41 @@ File Path                                  PID    Runtime      # DAGs    # Error
 /opt/airflow/dags/github_etl.py                                     1           0  0.22s           2026-12-11T06:03:09                      12
 /opt/airflow/dags/fastapi_health_check.py                           1           0  0.18s           2026-12-11T06:03:09                      12
 ================================================================================
+[2026-12-11T06:04:07.410+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                  PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/github_etl.py                                     1           0  0.52s           2026-12-11T06:03:40                      12
+/opt/airflow/dags/fastapi_health_check.py                           1           0  0.39s           2026-12-11T06:03:40                      12
+================================================================================
+[2026-12-11T06:04:12.502+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-12-11T06:04:12.658+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-12-11T06:04:37.973+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                  PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/github_etl.py                                     1           0  0.20s           2026-12-11T06:04:10                      12
+/opt/airflow/dags/fastapi_health_check.py                           1           0  0.17s           2026-12-11T06:04:10                      12
+================================================================================
+[2026-12-11T06:05:08.446+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                  PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/github_etl.py                                     1           0  0.20s           2026-12-11T06:04:41                      12
+/opt/airflow/dags/fastapi_health_check.py                           1           0  0.17s           2026-12-11T06:04:41                      12
+================================================================================
+[2026-12-11T06:05:39.140+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                  PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/github_etl.py                                     1           0  0.22s           2026-12-11T06:05:11                      12
+/opt/airflow/dags/fastapi_health_check.py                           1           0  0.17s           2026-12-11T06:05:11                      12
+================================================================================

@@ -229,7 +229,7 @@ http://localhost:8000/docs
 
 The GitHub ETL workflow is successfully executed and monitored using Apache Airflow.
 
-![Airflow ETL Success](screenshots/airflow_success.png)
+![Airflow ETL Success](C:\Users\abhir\OneDrive\Documents\AI_Tech_Platform\AI_Tech_Platform\airflow_success.png)
 
 
 ---
@@ -238,7 +238,7 @@ The GitHub ETL workflow is successfully executed and monitored using Apache Airf
 
 FastAPI automatically generates interactive API documentation using Swagger UI.
 
-![FastAPI Swagger Documentation](screenshots/fastapi_docs.png)
+![FastAPI Swagger Documentation](C:\Users\abhir\OneDrive\Documents\AI_Tech_Platform\AI_Tech_Platform\fastapi_docs.png)
 
 ---
 
