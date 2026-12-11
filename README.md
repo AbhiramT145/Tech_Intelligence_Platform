@@ -1,14 +1,14 @@
-# AI Tech Intelligence Platform
+# Tech Intelligence Platform
 
-An end-to-end data platform that collects GitHub repository intelligence through automated ETL workflows, stores processed data in PostgreSQL, and exposes the information through a FastAPI backend.
+Tech Intelligence Platform is an end-to-end data engineering platform that automates the extraction, transformation, storage, and exposure of GitHub repository data.
 
-This project demonstrates backend development, data engineering, API integration, database management, workflow orchestration, and containerized application deployment.
+The platform uses Apache Airflow to orchestrate ETL workflows, PostgreSQL for persistent storage, FastAPI to expose REST APIs, and Docker for containerized deployment.
 
 ---
 
 # Project Overview
 
-The AI Tech Intelligence Platform automates the process of collecting and managing technology ecosystem data.
+The Tech Intelligence Platform automates the process of collecting and managing technology ecosystem data.
 
 Apache Airflow is used to orchestrate ETL pipelines that extract repository information from the GitHub API, transform the data into structured records, and load it into PostgreSQL.
 
@@ -90,6 +90,17 @@ The complete application runs using Docker:
 
 Docker Compose manages the complete environment.
 
+# Project Metrics
+
+- Workflow Orchestration: Apache Airflow
+- Backend Framework: FastAPI
+- Database: PostgreSQL
+- External API: GitHub REST API
+- Repository Attributes Stored: 8
+- Application Database Tables: 4
+- Deployment: Docker Compose
+- API Documentation: Swagger UI
+
 ---
 
 # Tech Stack
@@ -127,7 +138,7 @@ Docker Compose manages the complete environment.
 # Project Structure
 
 ```
-AI_Tech_Platform/
+Tech_Intelligence_Platform/
 
 │
 ├── app/
@@ -256,9 +267,8 @@ Install:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/AbhiramT145/AI_Tech_Platform.git
-
-cd AI_Tech_Platform
+git clone git clone https://github.com/AbhiramT145/Tech_Intelligence_Platform.git
+cd Tech_Intelligence_Platform
 ```
 
 ---
