@@ -15,7 +15,7 @@ jobs:
       DB_PORT: 5432
       DB_NAME: test_db
       DB_USER: postgres
-      DB_PASSWORD: test_password
+      DB_PASSWORD: 1289
       GITHUB_TOKEN: test
 
     steps:
@@ -29,8 +29,8 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          python -m pip install --upgrade pip   
+          python -m pip install -r requirements.txt
 
       - name: Run Tests
         run: pytest
