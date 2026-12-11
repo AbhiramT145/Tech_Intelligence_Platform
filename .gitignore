@@ -40,3 +40,17 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Airflow logs
+airflow/logs/
+
+# Environment files
+.env
+
+# Docker
+*.pid
