@@ -26,8 +26,8 @@ Base.metadata.create_all(bind=engine)
 
 
 app = FastAPI(
-    title="AI Tech Platform API",
-    description="Backend API for the AI Tech Intelligence Platform",
+    title="Tech_Intelligence_Platform",
+    description="Backend API for the Tech_Intelligence_Platform",
     version="1.0.0",
 )
 

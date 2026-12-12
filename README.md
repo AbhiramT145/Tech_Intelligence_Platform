@@ -198,7 +198,7 @@ Tech_Intelligence_Platform/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/AbhiramT145/Tech_Intelligence_Platform.git
+git clone git clone https://github.com/AbhiramT145/Tech_Intelligence_Platform.git
 cd Tech_Intelligence_Platform
 ```
 
